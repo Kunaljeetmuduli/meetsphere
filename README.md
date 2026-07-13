@@ -51,14 +51,6 @@ The browser uses Supabase Auth, avatar Storage, and notification Realtime with a
    npm run dev:frontend
    ```
 
-   On Windows, start both in separate visible terminals with one command:
-
-   ```bat
-   start.bat
-   ```
-
-   Close the two terminal windows to stop the servers.
-
 6. Open `http://localhost:5173`.
 
 ## Commands
@@ -68,7 +60,6 @@ npm run lint                 # frontend ESLint
 npm run test                 # backend and frontend unit/API tests
 npm run build --prefix frontend
 npm run check                # lint, tests, and production build
-start.bat                    # Windows: start frontend and backend
 ```
 
 ## Project Structure
