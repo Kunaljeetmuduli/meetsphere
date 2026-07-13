@@ -30,3 +30,5 @@ docs/
 coverage/
 .vercel/
 .npm-cache/
+start.bat
+railway.json
