@@ -1,0 +1,245 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.975 0.012 235;
+    --foreground: 0.195 0.032 262;
+    --card: 0.995 0.006 235;
+    --card-foreground: 0.195 0.032 262;
+    --popover: 0.995 0.006 235;
+    --popover-foreground: 0.195 0.032 262;
+    --primary: 0.540 0.235 262;
+    --primary-foreground: 0.990 0.004 235;
+    --secondary: 0.925 0.105 132;
+    --secondary-foreground: 0.225 0.048 145;
+    --muted: 0.940 0.018 240;
+    --muted-foreground: 0.450 0.030 262;
+    --accent: 0.925 0.060 305;
+    --accent-foreground: 0.260 0.060 295;
+    --destructive: 0.580 0.210 25;
+    --destructive-foreground: 0.990 0.004 25;
+    --border: 0.845 0.030 250;
+    --input: 0.785 0.038 250;
+    --ring: 0.540 0.235 262;
+    --success: 0.860 0.190 132;
+    --success-foreground: 0.210 0.050 145;
+    --warning: 0.860 0.170 90;
+    --warning-foreground: 0.235 0.045 80;
+    --info: 0.540 0.235 262;
+    --info-foreground: 0.990 0.004 235;
+    --warm: 0.690 0.190 28;
+    --warm-foreground: 0.185 0.035 25;
+    --cobalt: 0.540 0.235 262;
+    --cobalt-foreground: 0.990 0.004 235;
+    --lime: 0.860 0.190 132;
+    --lime-foreground: 0.210 0.050 145;
+    --coral: 0.690 0.190 28;
+    --coral-foreground: 0.185 0.035 25;
+    --violet: 0.620 0.200 305;
+    --violet-foreground: 0.990 0.004 300;
+    --yellow: 0.860 0.170 90;
+    --yellow-foreground: 0.235 0.045 80;
+    --sidebar: 0.165 0.035 270;
+    --sidebar-foreground: 0.960 0.012 235;
+    --sidebar-muted: 0.720 0.030 250;
+    --sidebar-accent: 0.245 0.055 270;
+    --sidebar-border: 0.305 0.045 270;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0.150 0.025 270;
+    --foreground: 0.950 0.012 230;
+    --card: 0.200 0.030 270;
+    --card-foreground: 0.950 0.012 230;
+    --popover: 0.225 0.034 270;
+    --popover-foreground: 0.950 0.012 230;
+    --primary: 0.680 0.190 257;
+    --primary-foreground: 0.145 0.030 270;
+    --secondary: 0.315 0.070 135;
+    --secondary-foreground: 0.930 0.080 132;
+    --muted: 0.255 0.030 270;
+    --muted-foreground: 0.720 0.030 245;
+    --accent: 0.300 0.070 305;
+    --accent-foreground: 0.925 0.050 305;
+    --destructive: 0.680 0.180 25;
+    --destructive-foreground: 0.145 0.030 25;
+    --border: 0.335 0.040 270;
+    --input: 0.395 0.045 270;
+    --ring: 0.680 0.190 257;
+    --success: 0.820 0.170 132;
+    --success-foreground: 0.180 0.045 145;
+    --warning: 0.800 0.150 90;
+    --warning-foreground: 0.185 0.040 80;
+    --info: 0.680 0.190 257;
+    --info-foreground: 0.145 0.030 270;
+    --warm: 0.740 0.160 28;
+    --warm-foreground: 0.170 0.035 25;
+    --cobalt: 0.680 0.190 257;
+    --cobalt-foreground: 0.145 0.030 270;
+    --lime: 0.820 0.170 132;
+    --lime-foreground: 0.180 0.045 145;
+    --coral: 0.740 0.160 28;
+    --coral-foreground: 0.170 0.035 25;
+    --violet: 0.720 0.170 305;
+    --violet-foreground: 0.160 0.035 300;
+    --yellow: 0.800 0.150 90;
+    --yellow-foreground: 0.185 0.040 80;
+    --sidebar: 0.115 0.030 270;
+    --sidebar-foreground: 0.960 0.012 235;
+    --sidebar-muted: 0.700 0.030 250;
+    --sidebar-accent: 0.230 0.060 270;
+    --sidebar-border: 0.290 0.045 270;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: light;
+    font-family: Inter, "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+    letter-spacing: 0;
+    text-rendering: optimizeLegibility;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply min-w-[320px] bg-background text-foreground antialiased;
+    margin: 0;
+    min-height: 100dvh;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Space Grotesk Variable", Inter, "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+    letter-spacing: 0;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+  }
+
+  ::selection {
+    background: oklch(var(--primary) / 0.22);
+  }
+}
+
+@layer utilities {
+  .page-shell {
+    @apply mx-auto w-full max-w-[1380px] px-4 py-7 sm:px-7 lg:px-10 lg:py-10;
+  }
+
+  .content-list {
+    @apply divide-y overflow-hidden rounded-lg border bg-card;
+  }
+
+  .safe-bottom {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+}
+
+.str-chat,
+.str-chat__channel,
+.str-chat__container,
+.str-chat__main-panel,
+.str-chat__list,
+.str-chat__message-input {
+  --str-chat__primary-color: oklch(var(--primary));
+  --str-chat__active-primary-color: oklch(var(--primary));
+  --str-chat__surface-color: oklch(var(--card));
+  --str-chat__secondary-surface-color: oklch(var(--muted));
+  --str-chat__primary-surface-color: oklch(var(--accent));
+  --str-chat__primary-surface-color-low-emphasis: oklch(var(--accent) / 0.65);
+  --str-chat__border-radius-circle: 999px;
+  --str-chat__border-radius-md: 8px;
+  color: oklch(var(--foreground));
+}
+
+.str-chat__channel {
+  height: 100%;
+  background: oklch(var(--background));
+}
+
+.str-chat__container {
+  width: 100%;
+  height: 100% !important;
+  overflow: hidden;
+  background: oklch(var(--card));
+}
+
+.str-chat__list,
+.str-chat__message-input {
+  background: oklch(var(--card));
+}
+
+.str-chat__list-notifications {
+  display: none;
+}
+
+.message-workspace .str-chat__main-panel,
+.message-workspace .str-chat__channel,
+.message-workspace .str-chat__container,
+.message-workspace .str-chat__window {
+  min-width: 0;
+  height: 100%;
+}
+
+.message-workspace .str-chat__main-panel {
+  background: oklch(var(--card));
+}
+
+.message-workspace .str-chat__list {
+  padding: 0.75rem clamp(0.5rem, 2vw, 1.5rem);
+}
+
+.message-workspace .str-chat__message-simple__content {
+  border: 0;
+  border-radius: 8px 8px 8px 2px;
+  box-shadow: none;
+}
+
+.message-workspace .str-chat__message-simple--me .str-chat__message-simple__content {
+  border-radius: 8px 8px 2px 8px;
+  background: oklch(var(--primary));
+  color: oklch(var(--primary-foreground));
+}
+
+.message-workspace .str-chat__message-input {
+  border-top: 1px solid oklch(var(--border));
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.message-workspace .str-chat__message-input-inner {
+  border: 1px solid oklch(var(--border));
+  border-radius: 8px;
+  box-shadow: 0 10px 28px oklch(var(--foreground) / 0.07);
+}
+
+.message-workspace .str-chat__date-separator-date,
+.message-workspace .str-chat__unread-messages-separator {
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
