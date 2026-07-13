@@ -33,9 +33,9 @@ const LoginPage = () => {
   return (
     <AuthLayout>
       <div className="w-full">
-        <p className="text-xs font-bold uppercase text-primary">Member sign in</p>
-        <h1 className="mt-3 text-[32px] font-bold leading-tight sm:text-[38px]">Pick up the conversation.</h1>
-        <p className="mt-3 text-[15px] leading-6 text-muted-foreground">Your partners, messages, and next practice session are waiting.</p>
+        <p className="text-xs font-bold uppercase text-primary">Welcome back</p>
+        <h1 className="mt-3 text-[32px] font-bold leading-tight sm:text-[38px]">Sign in to MeetSphere.</h1>
+        <p className="mt-3 text-[15px] leading-6 text-muted-foreground">Continue to your conversations, connections, and guided practice.</p>
         <div className="mt-7"><GoogleButton /></div>
         <div className="my-5 flex items-center gap-3"><Separator className="flex-1" /><span className="text-xs text-muted-foreground">or use email</span><Separator className="flex-1" /></div>
 

@@ -19,17 +19,17 @@ const ProfileDetails = ({ profile, action, compact = false, className }) => {
 
   return (
     <article className={cn("bg-card", className)}>
-      <header className={cn("relative overflow-hidden bg-sidebar text-sidebar-foreground", compact ? "px-5 pb-6 pt-8" : "px-6 pb-8 pt-10 sm:px-9")}>
-        <span className="absolute right-8 top-7 size-16 rotate-12 rounded-lg bg-coral/75" aria-hidden="true" />
+      <header className={cn("relative overflow-hidden border-b bg-primary/5 text-foreground dark:bg-muted/40", compact ? "px-5 pb-6 pt-8" : "px-6 pb-8 pt-10 sm:px-9")}>
+        <span className="absolute right-8 top-7 size-16 rotate-12 rounded-lg bg-coral/20" aria-hidden="true" />
         <div className="relative flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
           <div className="flex min-w-0 items-center gap-4">
-            <UserAvatar user={profile} className={cn("border-sidebar-foreground/40 shadow-none", compact ? "size-20" : "size-24")} />
+            <UserAvatar user={profile} className={cn("border-border shadow-none", compact ? "size-20" : "size-24")} />
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-2">
                 <h1 className={cn("truncate font-display font-bold", compact ? "text-2xl" : "text-3xl")}>{profile?.fullName}</h1>
                 <Badge variant="lime" className="gap-1"><ShieldCheck className="size-3" />Active</Badge>
               </div>
-              <p className="mt-1 truncate text-sm text-sidebar-muted">@{profile?.username}</p>
+              <p className="mt-1 truncate text-sm text-muted-foreground">@{profile?.username}</p>
             </div>
           </div>
           {action && <div className="relative shrink-0">{action}</div>}

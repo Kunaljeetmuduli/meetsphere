@@ -9,8 +9,8 @@ const LanguagePill = ({ language, label, variant = "secondary" }) => {
     <Badge
       variant={variant}
       className={learning
-        ? "gap-2 border-transparent bg-violet/15 px-2.5 text-accent-foreground dark:bg-violet/20 dark:text-foreground"
-        : "gap-2 border-transparent bg-lime/25 px-2.5 text-lime-foreground dark:bg-lime/20 dark:text-foreground"}
+        ? "gap-2 border-transparent bg-violet/20 px-2.5 text-foreground"
+        : "gap-2 border-transparent bg-lime/25 px-2.5 text-foreground"}
       data-kind={label?.toLowerCase()}
     >
       <span className="text-sm leading-none" aria-hidden="true">{getLanguageFlag(language)}</span>

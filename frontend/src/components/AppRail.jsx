@@ -1,9 +1,9 @@
 import { Settings, ShieldCheck } from "lucide-react";
 import { NavLink } from "react-router-dom";
 
+import AccountMenu from "@/components/AccountMenu";
 import BrandMark from "@/components/BrandMark";
 import ThemeToggle from "@/components/ThemeToggle";
-import UserAvatar from "@/components/UserAvatar";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import useAuthUser from "@/hooks/useAuthUser";
 import { primaryNav } from "@/lib/navigation";
@@ -54,14 +54,13 @@ const AppRail = () => {
           </TooltipTrigger>
           <TooltipContent side="right">Settings</TooltipContent>
         </Tooltip>
-        <Tooltip>
-          <TooltipTrigger asChild>
-            <NavLink to="/profile" aria-label="Your profile" className="mt-1 rounded-full focus-visible:ring-offset-sidebar">
-              <UserAvatar user={authUser} className="size-10 border-sidebar-foreground/40 shadow-none" />
-            </NavLink>
-          </TooltipTrigger>
-          <TooltipContent side="right">{authUser?.fullName || "Profile"}</TooltipContent>
-        </Tooltip>
+        <AccountMenu
+          user={authUser}
+          side="right"
+          align="end"
+          className="mt-1 focus-visible:ring-offset-sidebar"
+          avatarClassName="size-10 border-sidebar-foreground/40"
+        />
       </div>
     </aside>
   );

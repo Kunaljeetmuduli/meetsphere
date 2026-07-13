@@ -41,6 +41,8 @@
     --violet-foreground: 0.990 0.004 300;
     --yellow: 0.860 0.170 90;
     --yellow-foreground: 0.235 0.045 80;
+    --auth-stage: 0.900 0.085 250;
+    --auth-stage-foreground: 0.190 0.045 262;
     --sidebar: 0.165 0.035 270;
     --sidebar-foreground: 0.960 0.012 235;
     --sidebar-muted: 0.720 0.030 250;
@@ -87,6 +89,8 @@
     --violet-foreground: 0.160 0.035 300;
     --yellow: 0.800 0.150 90;
     --yellow-foreground: 0.185 0.040 80;
+    --auth-stage: 0.225 0.060 272;
+    --auth-stage-foreground: 0.950 0.012 230;
     --sidebar: 0.115 0.030 270;
     --sidebar-foreground: 0.960 0.012 235;
     --sidebar-muted: 0.700 0.030 250;

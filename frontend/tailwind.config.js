@@ -54,6 +54,7 @@ export default {
         coral: { DEFAULT: "oklch(var(--coral) / <alpha-value>)", foreground: "oklch(var(--coral-foreground) / <alpha-value>)" },
         violet: { DEFAULT: "oklch(var(--violet) / <alpha-value>)", foreground: "oklch(var(--violet-foreground) / <alpha-value>)" },
         yellow: { DEFAULT: "oklch(var(--yellow) / <alpha-value>)", foreground: "oklch(var(--yellow-foreground) / <alpha-value>)" },
+        "auth-stage": { DEFAULT: "oklch(var(--auth-stage) / <alpha-value>)", foreground: "oklch(var(--auth-stage-foreground) / <alpha-value>)" },
         sidebar: {
           DEFAULT: "oklch(var(--sidebar) / <alpha-value>)",
           foreground: "oklch(var(--sidebar-foreground) / <alpha-value>)",

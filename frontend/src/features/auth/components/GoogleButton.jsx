@@ -13,7 +13,7 @@ const GoogleButton = () => {
   };
 
   return (
-    <Button type="button" variant="outline" className="w-full" onClick={handleGoogle}>
+    <Button type="button" variant="outline" className="h-11 w-full" onClick={handleGoogle}>
       <span className="grid size-5 place-items-center rounded-sm border text-xs font-bold" aria-hidden="true">G</span>
       Continue with Google
     </Button>

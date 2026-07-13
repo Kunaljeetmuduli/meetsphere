@@ -47,9 +47,9 @@ const SignUpPage = () => {
   return (
     <AuthLayout quote="A language becomes useful when another person is part of the practice.">
       <div className="w-full">
-        <p className="text-xs font-bold uppercase text-primary">Join MeetSphere</p>
-        <h1 className="mt-3 text-[32px] font-bold leading-tight sm:text-[38px]">Meet someone worth talking to.</h1>
-        <p className="mt-3 text-[15px] leading-6 text-muted-foreground">Build a useful profile, find a compatible partner, and start speaking.</p>
+        <p className="text-xs font-bold uppercase text-primary">New here?</p>
+        <h1 className="mt-3 text-[32px] font-bold leading-tight sm:text-[38px]">Create your MeetSphere account.</h1>
+        <p className="mt-3 text-[15px] leading-6 text-muted-foreground">Set up your language profile and meet your first practice partner.</p>
         <div className="mt-6"><GoogleButton /></div>
         <div className="my-5 flex items-center gap-3"><Separator className="flex-1" /><span className="text-xs text-muted-foreground">or use email</span><Separator className="flex-1" /></div>
         {mutation.isError && <Alert variant="destructive" className="mb-5"><AlertDescription>{mutation.error?.response?.data?.message || "Unable to create your account."}</AlertDescription></Alert>}

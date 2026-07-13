@@ -16,11 +16,11 @@ const badgeVariants = cva(
         destructive:
           "border-transparent bg-destructive text-destructive-foreground shadow hover:bg-destructive/80",
         outline: "text-foreground",
-        cobalt: "border-transparent bg-cobalt/12 text-primary dark:bg-cobalt/20 dark:text-foreground",
-        lime: "border-transparent bg-lime/25 text-lime-foreground dark:bg-lime/18 dark:text-foreground",
-        coral: "border-transparent bg-coral/18 text-coral-foreground dark:bg-coral/20 dark:text-foreground",
-        violet: "border-transparent bg-violet/15 text-accent-foreground dark:bg-violet/20 dark:text-foreground",
-        warning: "border-transparent bg-yellow/35 text-yellow-foreground dark:bg-yellow/20 dark:text-foreground",
+        cobalt: "border-transparent bg-cobalt/10 text-foreground dark:bg-cobalt/20",
+        lime: "border-transparent bg-lime/25 text-foreground dark:bg-lime/20",
+        coral: "border-transparent bg-coral/20 text-foreground",
+        violet: "border-transparent bg-violet/20 text-foreground",
+        warning: "border-transparent bg-yellow/30 text-foreground dark:bg-yellow/20",
       },
     },
     defaultVariants: {

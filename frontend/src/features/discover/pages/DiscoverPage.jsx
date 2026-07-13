@@ -117,10 +117,10 @@ const DiscoverPage = () => {
         <p className="mt-1 text-sm leading-5 text-muted-foreground">Search by language, place, or practice style.</p>
       </div>
       <div className="flex-1 space-y-5 overflow-y-auto px-5 py-5">
-        <div className="rounded-lg bg-sidebar p-4 text-sidebar-foreground">
-          <p className="text-xs font-semibold text-sidebar-muted">Your exchange</p>
+        <div className="rounded-lg border bg-primary/5 p-4 text-foreground dark:bg-muted/40">
+          <p className="text-xs font-semibold text-muted-foreground">Your exchange</p>
           <div className="mt-3 flex flex-wrap gap-2"><LanguagePill language={authUser?.nativeLanguage} label="Native" /><LanguagePill language={authUser?.learningLanguage} label="Learning" /></div>
-          <Link to="/profile" className="mt-3 inline-flex text-xs font-bold text-yellow hover:underline">Tune your profile</Link>
+          <Link to="/profile" className="mt-3 inline-flex text-xs font-bold text-primary hover:underline">Tune your profile</Link>
         </div>
         <div className="relative"><Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" /><Input value={searchDraft} onChange={(event) => setSearchDraft(event.target.value)} className="pl-9" placeholder="Name, bio, or place" aria-label="Search people" /></div>
         <FilterFields idPrefix="desktop-discover" filters={filters} locationDraft={locationDraft} timezoneDraft={timezoneDraft} setLocationDraft={setLocationDraft} setTimezoneDraft={setTimezoneDraft} setFilter={setFilter} />

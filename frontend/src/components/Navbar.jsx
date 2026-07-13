@@ -2,9 +2,9 @@ import { Bell } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
 
+import AccountMenu from "@/components/AccountMenu";
 import BrandLogo from "@/components/BrandLogo";
 import BrandMark from "@/components/BrandMark";
-import UserAvatar from "@/components/UserAvatar";
 import { Button } from "@/components/ui/button";
 import useAuthUser from "@/hooks/useAuthUser";
 import { getNotifications } from "@/lib/api";
@@ -42,7 +42,7 @@ const Navbar = ({ standalone = false }) => {
             {unreadCount > 0 && <span className="absolute right-1 top-1 size-2 rounded-full bg-coral" />}
           </Link>
         </Button>
-        <Link to="/profile" aria-label="Your profile"><UserAvatar user={authUser} className="size-8 shadow-none" /></Link>
+        <AccountMenu user={authUser} avatarClassName="size-8" />
       </div>
     </header>
   );
