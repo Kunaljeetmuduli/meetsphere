@@ -82,16 +82,4 @@ DESIGN.md             visual system, layout, motion, and accessibility rules
 .github/workflows/    automated quality gates
 ```
 
-## Verification Status
 
-Local lint, 48 focused unit/API tests, and the production frontend build pass. Full authenticated workflow verification requires the manually created personal Supabase and Stream environments; the connected company Supabase account is intentionally never used.
-
-Known performance characteristic: Stream Chat is a large lazy-loaded route chunk. It does not block the initial authentication or app-shell bundle.
-
-## Interview Talking Points
-
-- Why Supabase owns identity and relational authorization while Stream owns communication infrastructure.
-- Why Express remains the policy boundary even though Supabase offers a Data API.
-- How RLS, BFF checks, member-only provisioning, account status, and moderation audit logs provide defense in depth.
-- How a narrow one-to-one scope made mobile behavior, recovery states, safety, and guided practice complete.
-- How request IDs, focused tests, CI, health checks, and documented tradeoffs make the project reliable without unnecessary operational tooling.
